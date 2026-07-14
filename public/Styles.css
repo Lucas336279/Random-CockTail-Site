@@ -1,0 +1,160 @@
+body {
+    background-color: #EA7B7B;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    min-height: 100vh; 
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px; /* Evita que o card cole nas bordas em telas menores */
+    box-sizing: border-box;
+}
+
+/* O Card Principal */
+.All {
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr; /* Dá um pouquinho mais de espaço para o texto */
+    gap: 30px; 
+
+    max-width: 850px; /* Aumentado ligeiramente para acomodar melhor os textos */
+    width: 100%;
+    background-color: #D25353;
+    
+    border-radius: 24px; 
+    padding: 35px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2); 
+    color: white;
+}
+
+/* Container da foto */
+.foto-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+img {
+    border-radius: 18px;
+    width: 100%; 
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Sombra na foto para dar destaque */
+    margin: 20px;
+}
+
+/* Container dos textos */
+.info-container {
+    display: grid;
+    justify-content: center; 
+}
+
+h1 {
+    font-size: 2.4rem;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+/* Tags de Categoria e Alcoólico */
+.tags {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.tag {
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px); /* Efeito de vidro moderno */
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Seção de detalhes e blocos de texto */
+.detalhe-copo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px; /* Separa as caixas de texto */
+}
+
+.info-container p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-top: 5px;
+    background-color: rgba(0, 0, 0, 0.12); /* Fundo sutil para cada bloco */
+    padding: 12px 16px;
+    border-radius: 12px;
+}
+
+/* Título da lista de ingredientes */
+.detalhe-copo ul::before {
+    content: "Ingredientes";
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Lista de Ingredientes */
+.detalhe-copo ul {
+    margin: 0;
+    padding: 0;
+    list-style: none; /* Remove as bolinhas padrão sem graça */
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.detalhe-copo li {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+}
+
+/* Adiciona um marcador elegante antes de cada ingrediente */
+.detalhe-copo li::before {
+    content: "•";
+    color: #EA7B7B; /* Cor contrastante para o marcador */
+    font-weight: bold;
+    display: inline-block; 
+    width: 1em;
+    margin-left: -0.2em;
+}
+
+/* Responsividade: para telas de celular virar uma coluna só */
+@media (max-width: 680px) {
+    .All {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+        margin-top: 10px;
+    }
+}
+
+.btn-recarregar{
+
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    background-color: #FFEAD3;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 10pt;
+    font-weight: bold;
+    border: 0px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); 
+
+}
